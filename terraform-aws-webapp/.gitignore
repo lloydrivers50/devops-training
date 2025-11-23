@@ -1,0 +1,61 @@
+# ============================================================================
+# Terraform .gitignore
+# ============================================================================
+# Prevents sensitive and generated files from being committed to Git
+# ============================================================================
+
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files contain sensitive information and current state
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files that may contain secrets
+# Add terraform.tfvars to version control if it contains only non-sensitive values
+terraform.tfvars
+*.auto.tfvars
+
+# Ignore override files as they are usually used to override resources locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore plan files
+*.tfplan
+
+# Ignore .terraform.lock.hcl if you want (uncomment below)
+# Some teams commit this for reproducible builds
+# .terraform.lock.hcl
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backup files
+*.backup
+*.bak
+
+# SSH keys (never commit these!)
+*.pem
+*.ppk
+
+# Environment files
+.env
+.env.*
+
+# Log files
+*.log
